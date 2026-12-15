@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.AdminNAVIGATIONDRAW"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:statusBarColor">#6750A4</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.AdminNAVIGATIONDRAW"
+        parent="Base.Theme.AdminNAVIGATIONDRAW" />
+
+</resources>
